@@ -1,0 +1,139 @@
+{
+  "companies": [
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "company_name": "Apple Inc.",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "MSFT",
+      "cik": "0000789019",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "NVDA",
+      "cik": "0001045810",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Semiconductors"
+    },
+    {
+      "ticker": "AMZN",
+      "cik": "0001018724",
+      "company_name": "Amazon.com, Inc.",
+      "sector": "Consumer & Cloud"
+    }
+  ],
+  "financial_facts": [
+    {"cik": "0000320193", "ticker": "AAPL", "company_name": "Apple Inc.", "metric": "revenue", "value": 383285000000, "unit": "USD", "fiscal_year": 2023, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2023-11-03", "period_end": "2023-09-30", "accession_number": "0000320193-23-000106", "raw_xbrl_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"},
+    {"cik": "0000320193", "ticker": "AAPL", "company_name": "Apple Inc.", "metric": "net_income", "value": 96995000000, "unit": "USD", "fiscal_year": 2023, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2023-11-03", "period_end": "2023-09-30", "accession_number": "0000320193-23-000106", "raw_xbrl_tag": "NetIncomeLoss"},
+    {"cik": "0000320193", "ticker": "AAPL", "company_name": "Apple Inc.", "metric": "rd_expense", "value": 29915000000, "unit": "USD", "fiscal_year": 2023, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2023-11-03", "period_end": "2023-09-30", "accession_number": "0000320193-23-000106", "raw_xbrl_tag": "ResearchAndDevelopmentExpense"},
+    {"cik": "0000320193", "ticker": "AAPL", "company_name": "Apple Inc.", "metric": "revenue", "value": 391035000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-11-01", "period_end": "2024-09-28", "accession_number": "0000320193-24-000123", "raw_xbrl_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"},
+    {"cik": "0000320193", "ticker": "AAPL", "company_name": "Apple Inc.", "metric": "net_income", "value": 93736000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-11-01", "period_end": "2024-09-28", "accession_number": "0000320193-24-000123", "raw_xbrl_tag": "NetIncomeLoss"},
+    {"cik": "0000320193", "ticker": "AAPL", "company_name": "Apple Inc.", "metric": "rd_expense", "value": 31370000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-11-01", "period_end": "2024-09-28", "accession_number": "0000320193-24-000123", "raw_xbrl_tag": "ResearchAndDevelopmentExpense"},
+    {"cik": "0000320193", "ticker": "AAPL", "company_name": "Apple Inc.", "metric": "operating_income", "value": 123216000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-11-01", "period_end": "2024-09-28", "accession_number": "0000320193-24-000123", "raw_xbrl_tag": "OperatingIncomeLoss"},
+
+    {"cik": "0000789019", "ticker": "MSFT", "company_name": "Microsoft Corporation", "metric": "revenue", "value": 211915000000, "unit": "USD", "fiscal_year": 2023, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2023-07-27", "period_end": "2023-06-30", "accession_number": "0000950170-23-035122", "raw_xbrl_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"},
+    {"cik": "0000789019", "ticker": "MSFT", "company_name": "Microsoft Corporation", "metric": "net_income", "value": 72361000000, "unit": "USD", "fiscal_year": 2023, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2023-07-27", "period_end": "2023-06-30", "accession_number": "0000950170-23-035122", "raw_xbrl_tag": "NetIncomeLoss"},
+    {"cik": "0000789019", "ticker": "MSFT", "company_name": "Microsoft Corporation", "metric": "revenue", "value": 245122000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-07-30", "period_end": "2024-06-30", "accession_number": "0000950170-24-087843", "raw_xbrl_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"},
+    {"cik": "0000789019", "ticker": "MSFT", "company_name": "Microsoft Corporation", "metric": "net_income", "value": 88136000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-07-30", "period_end": "2024-06-30", "accession_number": "0000950170-24-087843", "raw_xbrl_tag": "NetIncomeLoss"},
+    {"cik": "0000789019", "ticker": "MSFT", "company_name": "Microsoft Corporation", "metric": "rd_expense", "value": 29510000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-07-30", "period_end": "2024-06-30", "accession_number": "0000950170-24-087843", "raw_xbrl_tag": "ResearchAndDevelopmentExpense"},
+    {"cik": "0000789019", "ticker": "MSFT", "company_name": "Microsoft Corporation", "metric": "operating_income", "value": 109433000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-07-30", "period_end": "2024-06-30", "accession_number": "0000950170-24-087843", "raw_xbrl_tag": "OperatingIncomeLoss"},
+
+    {"cik": "0001045810", "ticker": "NVDA", "company_name": "NVIDIA Corporation", "metric": "revenue", "value": 60922000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-02-21", "period_end": "2024-01-28", "accession_number": "0001045810-24-000029", "raw_xbrl_tag": "Revenues"},
+    {"cik": "0001045810", "ticker": "NVDA", "company_name": "NVIDIA Corporation", "metric": "net_income", "value": 29760000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-02-21", "period_end": "2024-01-28", "accession_number": "0001045810-24-000029", "raw_xbrl_tag": "NetIncomeLoss"},
+    {"cik": "0001045810", "ticker": "NVDA", "company_name": "NVIDIA Corporation", "metric": "rd_expense", "value": 8675000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-02-21", "period_end": "2024-01-28", "accession_number": "0001045810-24-000029", "raw_xbrl_tag": "ResearchAndDevelopmentExpense"},
+    {"cik": "0001045810", "ticker": "NVDA", "company_name": "NVIDIA Corporation", "metric": "revenue", "value": 130497000000, "unit": "USD", "fiscal_year": 2025, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2025-02-26", "period_end": "2025-01-26", "accession_number": "0001045810-25-000023", "raw_xbrl_tag": "Revenues"},
+    {"cik": "0001045810", "ticker": "NVDA", "company_name": "NVIDIA Corporation", "metric": "net_income", "value": 72880000000, "unit": "USD", "fiscal_year": 2025, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2025-02-26", "period_end": "2025-01-26", "accession_number": "0001045810-25-000023", "raw_xbrl_tag": "NetIncomeLoss"},
+    {"cik": "0001045810", "ticker": "NVDA", "company_name": "NVIDIA Corporation", "metric": "rd_expense", "value": 12914000000, "unit": "USD", "fiscal_year": 2025, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2025-02-26", "period_end": "2025-01-26", "accession_number": "0001045810-25-000023", "raw_xbrl_tag": "ResearchAndDevelopmentExpense"},
+
+    {"cik": "0001018724", "ticker": "AMZN", "company_name": "Amazon.com, Inc.", "metric": "revenue", "value": 574785000000, "unit": "USD", "fiscal_year": 2023, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2024-02-02", "period_end": "2023-12-31", "accession_number": "0001018724-24-000008", "raw_xbrl_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"},
+    {"cik": "0001018724", "ticker": "AMZN", "company_name": "Amazon.com, Inc.", "metric": "revenue", "value": 637959000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2025-02-07", "period_end": "2024-12-31", "accession_number": "0001018724-25-000004", "raw_xbrl_tag": "RevenueFromContractWithCustomerExcludingAssessedTax"},
+    {"cik": "0001018724", "ticker": "AMZN", "company_name": "Amazon.com, Inc.", "metric": "net_income", "value": 59248000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2025-02-07", "period_end": "2024-12-31", "accession_number": "0001018724-25-000004", "raw_xbrl_tag": "NetIncomeLoss"},
+    {"cik": "0001018724", "ticker": "AMZN", "company_name": "Amazon.com, Inc.", "metric": "operating_income", "value": 68593000000, "unit": "USD", "fiscal_year": 2024, "fiscal_period": "FY", "form_type": "10-K", "filed_date": "2025-02-07", "period_end": "2024-12-31", "accession_number": "0001018724-25-000004", "raw_xbrl_tag": "OperatingIncomeLoss"}
+  ],
+  "filing_sections": [
+    {
+      "doc_id": "AAPL-10K-FY2024-ITEM1A",
+      "ticker": "AAPL",
+      "form_type": "10-K",
+      "fiscal_year": 2024,
+      "section": "Item 1A - Risk Factors (Supply Chain & Geopolitics)",
+      "page_ref": "p.8-11",
+      "text": "Substantially all of Apple's hardware manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan, and Vietnam. Single-source and limited-source component dependencies for custom Apple silicon fabricated at advanced nanometer nodes expose operations to geopolitical tariffs, export restrictions, and foundry capacity constraints. Additionally, European Union Digital Markets Act (DMA) compliance changes to the App Store fee structure and alternative distribution channels in the EEA could materially reduce Services gross margins."
+    },
+    {
+      "doc_id": "AAPL-10K-FY2024-ITEM7",
+      "ticker": "AAPL",
+      "form_type": "10-K",
+      "fiscal_year": 2024,
+      "section": "Item 7 - MD&A (Services & Tax Impact)",
+      "page_ref": "p.21-24",
+      "text": "Apple reported FY2024 total net sales of $391.035 billion, up 2.0% year-over-year from $383.285 billion in FY2023, led by Services net sales reaching $96.169 billion with a 73.9% gross margin. Net income decreased to $93.736 billion in FY2024 primarily due to a one-time $10.2 billion income tax charge recorded in Q4 FY2024 following the European Court of Justice ruling on Ireland State Aid. Research and development expenses rose to $31.370 billion (8.0% of net sales), driven by Apple Intelligence foundation models and custom silicon engineering."
+    },
+    {
+      "doc_id": "AAPL-10K-FY2024-NOTE2",
+      "ticker": "AAPL",
+      "form_type": "10-K",
+      "fiscal_year": 2024,
+      "section": "Note 2 - Revenue Recognition (ASC 606)",
+      "page_ref": "p.38",
+      "text": "Under ASC 606 (Revenue from Contracts with Customers), Apple allocates transaction prices across multiple performance obligations—hardware devices, embedded software upgrades, and non-software services such as iCloud—based on relative standalone selling prices (SSP). Deferred revenue associated with unspecified future software upgrades and AppleCare support is recognized ratably over the estimated service period, while hardware revenue is recognized upon transfer of control."
+    },
+    {
+      "doc_id": "MSFT-10K-FY2024-ITEM1A",
+      "ticker": "MSFT",
+      "form_type": "10-K",
+      "fiscal_year": 2024,
+      "section": "Item 1A - Risk Factors (AI Infrastructure & Concentration)",
+      "page_ref": "p.14-18",
+      "text": "Microsoft's rapid expansion of Azure AI datacenter capacity requires multi-year capital commitments for GPUs, custom AI accelerators, power grid interconnects, and liquid-cooling facilities. Supply constraints for specialized semiconductors or utility power bottlenecks could delay Azure revenue realization. Microsoft also highlights regulatory scrutiny over AI foundation model partnerships, cloud market competition investigations by the FTC, CMA, and European Commission, and heightened cybersecurity threats targeting enterprise cloud identities."
+    },
+    {
+      "doc_id": "MSFT-10K-FY2024-ITEM7",
+      "ticker": "MSFT",
+      "form_type": "10-K",
+      "fiscal_year": 2024,
+      "section": "Item 7 - MD&A (Intelligent Cloud & CapEx)",
+      "page_ref": "p.34-39",
+      "text": "Microsoft FY2024 revenue grew 15.7% year-over-year to $245.122 billion, with Intelligent Cloud revenue surpassing $105.4 billion and Azure and other cloud services growing 30%, including an 8-point contribution from AI services. Operating income reached $109.433 billion (44.6% operating margin) and net income rose 21.8% to $88.136 billion. Capital expenditures including finance leases surged to $55.7 billion in FY2024 to expand cloud and AI compute infrastructure, while R&D expense totaled $29.510 billion."
+    },
+    {
+      "doc_id": "NVDA-10K-FY2025-ITEM1A",
+      "ticker": "NVDA",
+      "form_type": "10-K",
+      "fiscal_year": 2025,
+      "section": "Item 1A - Risk Factors (Export Controls & Customer Concentration)",
+      "page_ref": "p.12-17",
+      "text": "NVIDIA discloses significant exposure to U.S. Bureau of Industry and Security (BIS) export control regulations restricting shipments of high-performance datacenter GPUs (including A100, H100, H200, and Blackwell architectures) to China and certain Country Group D5 jurisdictions without licenses. Furthermore, customer concentration increased substantially in FY2025: three direct hyperscale customers individually accounted for 12%, 11%, and 11% of total revenue (34% combined), while TSMC remains the sole foundry manufacturing NVIDIA's leading-edge CoWoS-packaged Blackwell and Hopper accelerators."
+    },
+    {
+      "doc_id": "NVDA-10K-FY2025-ITEM7",
+      "ticker": "NVDA",
+      "form_type": "10-K",
+      "fiscal_year": 2025,
+      "section": "Item 7 - MD&A (Data Center Surge & Blackwell Ramp)",
+      "page_ref": "p.31-36",
+      "text": "NVIDIA FY2025 revenue more than doubled (+114.2%) to $130.497 billion compared to $60.922 billion in FY2024, propelled by Data Center revenue of $115.186 billion (88.3% of total sales). GAAP net income surged 144.9% to $72.880 billion with a 75.0% GAAP gross margin, though management noted near-term gross margin moderation into the low-70% range during the initial Blackwell rack-scale (GB200 NVL72) manufacturing ramp. R&D expense increased 48.9% to $12.914 billion to fund CUDA software, NVLink interconnects, and next-generation Rubin architecture."
+    },
+    {
+      "doc_id": "AMZN-10K-FY2024-ITEM1A",
+      "ticker": "AMZN",
+      "form_type": "10-K",
+      "fiscal_year": 2024,
+      "section": "Item 1A - Risk Factors (AWS CapEx & Antitrust)",
+      "page_ref": "p.7-12",
+      "text": "Amazon identifies intense competition in cloud infrastructure and generative AI workloads, requiring substantial upfront capital outlays for AWS datacenters, Trainium/Inferentia custom silicon, and regional power contracts. Useful-life accounting estimates for servers and networking equipment directly affect operating income; extending server useful life from 5 to 6 years in Q1 2024 reduced depreciation expense, whereas accelerating AI hardware obsolescence could reverse this benefit. Amazon also faces ongoing FTC and state attorneys general antitrust litigation regarding marketplace seller practices."
+    },
+    {
+      "doc_id": "AMZN-10K-FY2024-ITEM7",
+      "ticker": "AMZN",
+      "form_type": "10-K",
+      "fiscal_year": 2024,
+      "section": "Item 7 - MD&A (AWS Margins & Regionalization)",
+      "page_ref": "p.24-29",
+      "text": "Amazon FY2024 net sales increased 11.0% to $637.959 billion from $574.785 billion in FY2023, while operating income jumped 86.1% to $68.593 billion and net income reached $59.248 billion. AWS segment sales grew 18.5% to $107.556 billion with an expanding 37.0% operating margin ($39.834 billion operating income), driven by generative AI workloads and cost discipline. North America retail fulfillment regionalization lowered cost-to-serve per unit, while 2024 capital expenditures reached $83.0 billion primarily for AWS AI infrastructure."
+    }
+  ]
+}

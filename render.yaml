@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: edgar-sentinel
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: RETRIEVAL_EMBEDDING_BACKEND
+        value: tfidf
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: API_PORT
+        value: 8000

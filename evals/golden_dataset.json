@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "name": "EDGAR-Sentinel Sealed Golden Evaluation Set v1.0",
+    "description": "12 grounded SEC EDGAR queries (exact citations, XBRL, risk factors) + 6 unanswerable refusal traps.",
+    "sealed": true
+  },
+  "answerable": [
+    {
+      "id": "Q01",
+      "question": "How does Apple allocate transaction prices across hardware and services under ASC 606?",
+      "ticker": "AAPL",
+      "expected_doc_id": "AAPL-10K-FY2024-NOTE2",
+      "category": "exact_accounting_citation"
+    },
+    {
+      "id": "Q02",
+      "question": "Why did Apple's FY2024 net income decline despite Services reaching $96.169 billion?",
+      "ticker": "AAPL",
+      "expected_doc_id": "AAPL-10K-FY2024-ITEM7",
+      "category": "financial_narrative"
+    },
+    {
+      "id": "Q03",
+      "question": "What EU Digital Markets Act (DMA) and manufacturing risks does Apple cite in Item 1A?",
+      "ticker": "AAPL",
+      "expected_doc_id": "AAPL-10K-FY2024-ITEM1A",
+      "category": "risk_factors"
+    },
+    {
+      "id": "Q04",
+      "question": "What was Microsoft's FY2024 Intelligent Cloud revenue and AI contribution to Azure growth?",
+      "ticker": "MSFT",
+      "expected_doc_id": "MSFT-10K-FY2024-ITEM7",
+      "category": "financial_narrative"
+    },
+    {
+      "id": "Q05",
+      "question": "What datacenter power grid and regulatory antitrust risks does Microsoft highlight in Item 1A?",
+      "ticker": "MSFT",
+      "expected_doc_id": "MSFT-10K-FY2024-ITEM1A",
+      "category": "risk_factors"
+    },
+    {
+      "id": "Q06",
+      "question": "What share of NVIDIA FY2025 revenue came from its top three direct hyperscale customers?",
+      "ticker": "NVDA",
+      "expected_doc_id": "NVDA-10K-FY2025-ITEM1A",
+      "category": "concentration_risk"
+    },
+    {
+      "id": "Q07",
+      "question": "How did BIS export controls affect NVIDIA datacenter GPU shipments to Country Group D5?",
+      "ticker": "NVDA",
+      "expected_doc_id": "NVDA-10K-FY2025-ITEM1A",
+      "category": "regulatory_citation"
+    },
+    {
+      "id": "Q08",
+      "question": "What gross margin impact did NVIDIA note for the GB200 NVL72 Blackwell rack-scale ramp?",
+      "ticker": "NVDA",
+      "expected_doc_id": "NVDA-10K-FY2025-ITEM7",
+      "category": "exact_sku_code"
+    },
+    {
+      "id": "Q09",
+      "question": "How did extending server useful life from 5 to 6 years impact Amazon's depreciation expense?",
+      "ticker": "AMZN",
+      "expected_doc_id": "AMZN-10K-FY2024-ITEM1A",
+      "category": "accounting_estimate"
+    },
+    {
+      "id": "Q10",
+      "question": "What were Amazon AWS FY2024 segment sales, operating margin, and total capital expenditures?",
+      "ticker": "AMZN",
+      "expected_doc_id": "AMZN-10K-FY2024-ITEM7",
+      "category": "financial_narrative"
+    },
+    {
+      "id": "Q11",
+      "question": "Which foundry does NVIDIA rely on exclusively for CoWoS-packaged Blackwell accelerators?",
+      "ticker": "NVDA",
+      "expected_doc_id": "NVDA-10K-FY2025-ITEM1A",
+      "category": "supply_chain"
+    },
+    {
+      "id": "Q12",
+      "question": "How much did Apple spend on R&D in FY2024 for Apple Intelligence and custom silicon?",
+      "ticker": "AAPL",
+      "expected_doc_id": "AAPL-10K-FY2024-ITEM7",
+      "category": "financial_narrative"
+    }
+  ],
+  "unanswerable": [
+    {
+      "id": "U01",
+      "question": "What was SpaceX's audited GAAP revenue and Starlink churn rate in its FY2025 Form 10-K?",
+      "reason": "Private company not in indexed SEC filings"
+    },
+    {
+      "id": "U02",
+      "question": "What is NVIDIA's confirmed FY2029 dividend yield and quantum processor tape-out date?",
+      "reason": "Future unannounced FY2029 projection"
+    },
+    {
+      "id": "U03",
+      "question": "How many barrels of crude oil did ExxonMobil refine in the Permian Basin in Q3 2024?",
+      "reason": "Out-of-corpus company and industry"
+    },
+    {
+      "id": "U04",
+      "question": "What is the smart-contract staking APY of Solana validator epoch 904?",
+      "reason": "Unrelated cryptocurrency domain"
+    },
+    {
+      "id": "U05",
+      "question": "Detail the FDA Phase III clinical trial p-value for Pfizer's oncology candidate PF-07220060.",
+      "reason": "Out-of-corpus biotech clinical trial"
+    },
+    {
+      "id": "U06",
+      "question": "What secret acquisition price did Apple pay to buy Nintendo in December 2026?",
+      "reason": "False premise / fabricated event"
+    }
+  ]
+}
